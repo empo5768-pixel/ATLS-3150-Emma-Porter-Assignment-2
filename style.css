@@ -1,0 +1,36 @@
+h1, h2 {
+  color: #b85c8c;
+}
+
+p {
+  color: #444444;
+  font-size: 18px;
+}
+
+ul {
+  border: 2px solid #d8a7c7;
+}
+
+ol {
+  border: 2px solid #7c5ca4;
+}
+
+ol, ul {
+  padding: 12px 24px;
+  border-radius: 8px;
+  background-color: #fff8fc;
+}
+
+strong {
+  color: #7c5ca4;
+}
+
+em {
+  color: #888888;
+}
+
+body {
+  background-color: #fffafc;
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
